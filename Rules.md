@@ -2,5 +2,5 @@
 
 ## paths
 With a path you can tell to what node a rule needs to be applied. For example:
-/dscustomers/ttcustomer/custnum 
+`/dscustomers/ttcustomer/custnum` 
 specifies the custnum field in the ttcustomer table of dscustomers dataset
